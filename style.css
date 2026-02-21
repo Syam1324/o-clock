@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#jam {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(193, 207, 207);
+    position: relative;
+}
+
+#jam::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    background: linear-gradient( 0deg, rgb(124, 42, 42), rgb(177, 138, 64), rgb(184, 184, 65), rgb(64, 192, 64), rgb(64, 165, 165), rgb(65, 65, 209), rgb(173, 92, 173), rgb(110, 15, 15));
+    animation: putar 4s linear infinite;
+    z-index: -1;
+}
+
+#jam::after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border-radius: 50%;
+    background: #111;
+    z-index: -1;
+}
+
+@keyframes putar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
